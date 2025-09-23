@@ -1,0 +1,15 @@
+#label{
+    text-decoration: none;
+}
+a:hover{
+    color: red;
+}
+a:active{
+    color: green;
+}
+/* a:visited{
+    color: gold;
+} */
+a:link{
+    color: lightslategray;
+}

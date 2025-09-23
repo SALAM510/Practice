@@ -1,0 +1,15 @@
+#profile-card{
+   padding: 10px;  
+   margin: auto;
+   max-width: 250px; 
+   border-radius: 10px;
+   border: 1px solid black;
+}
+#profile-picture{
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+}
+#profile-label{
+   font-size: 20px;
+}
